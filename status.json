@@ -1,0 +1,20 @@
+{
+  "fixedEntries": 30,
+  "upstream": "ok",
+  "dynamicPublishing": true,
+  "localDynamicEntries": 2,
+  "mbn": [
+    {
+      "bitrate": 1000,
+      "state": "available",
+      "origin": "upstream",
+      "expiresAt": "2026-12-24T23:41:42.000Z"
+    },
+    {
+      "bitrate": 600,
+      "state": "available",
+      "origin": "upstream",
+      "expiresAt": "2026-12-24T23:41:43.000Z"
+    }
+  ]
+}

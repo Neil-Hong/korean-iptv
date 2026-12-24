@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+*.local.m3u
+*.local.json
+*.tmp

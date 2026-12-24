@@ -1,0 +1,233 @@
+{
+  "description": "基于原63个候选源筛选；固定源保留原线路，不含临时签名。",
+  "fixed": [
+    {
+      "id": "YonhapNews.kr",
+      "name": "Yonhap News TV [PC VPN流畅]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_216_AB271679.m3u8"
+    },
+    {
+      "id": "MBCTV.kr",
+      "name": "MBC News [PC VPN流畅·TV卡顿]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "http://koreatv.dothome.co.kr/mbc.php"
+    },
+    {
+      "id": "KBS1TV.kr",
+      "name": "KBS 1TV [社区动态入口·授权未核实]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "http://koreatv.dothome.co.kr/kbs1.php"
+    },
+    {
+      "id": "KBS2TV.kr",
+      "name": "KBS 2TV [社区动态入口·授权未核实]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "http://koreatv.dothome.co.kr/kbs2.php"
+    },
+    {
+      "id": "HLAODTV.kr",
+      "name": "MBC Chungbuk [地方台·备用线路]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8"
+    },
+    {
+      "id": "JTBC.fast",
+      "name": "JTBC FAST [实际节目待确认]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "https://noh-slb-samsung-fastcdn.uplus.co.kr/jtbc.stream/noll_index-v1-a1.m3u8"
+    },
+    {
+      "id": "SBSNews.kr",
+      "name": "SBS No.1 News [FAST直连]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "https://cc-0o3qqw2a7hb1t.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0o3qqw2a7hb1t/master.m3u8"
+    },
+    {
+      "id": "JTBCNews.kr",
+      "name": "JTBC News [FAST直连]",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "https://cc-k8vqdb7zen3j9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-k8vqdb7zen3j9/GCKB/JTBC/JTBCNews_KR/JTBCNews.m3u8"
+    },
+    {
+      "id": "TVChosun.kr",
+      "name": "TV Chosun [源 1]",
+      "group": "01 综合与新闻",
+      "options": [
+        "#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv"
+      ],
+      "url": "https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s3/chunklist.m3u8"
+    },
+    {
+      "id": "TVChosun.kr",
+      "name": "TV Chosun [源 2]",
+      "group": "01 综合与新闻",
+      "options": [
+        "#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv"
+      ],
+      "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8"
+    },
+    {
+      "id": "TVChosun2.kr",
+      "name": "TV Chosun 2 [源 1]",
+      "group": "01 综合与新闻",
+      "options": [
+        "#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv"
+      ],
+      "url": "https://onair2cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/chunklist.m3u8"
+    },
+    {
+      "id": "TVChosun2.kr",
+      "name": "TV Chosun 2 [源 2]",
+      "group": "01 综合与新闻",
+      "options": [
+        "#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv"
+      ],
+      "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8"
+    },
+    {
+      "id": "YTN.kr",
+      "name": "YTN",
+      "group": "01 综合与新闻",
+      "options": [],
+      "url": "https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_9171188557012390620_hls.m3u8"
+    },
+    {
+      "id": "HLANDTV.kr",
+      "name": "Chuncheon MBC TV [非全天]",
+      "group": "02 MBC 地方台",
+      "options": [],
+      "url": "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8"
+    },
+    {
+      "id": "HLCQDTV.kr",
+      "name": "Daejeon MBC TV [非全天]",
+      "group": "02 MBC 地方台",
+      "options": [],
+      "url": "https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8"
+    },
+    {
+      "id": "HLAODTV.kr",
+      "name": "MBC Chungbuk TV",
+      "group": "02 MBC 地方台",
+      "options": [],
+      "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8"
+    },
+    {
+      "id": "HLAMDTV.kr",
+      "name": "Mokpo MBC TV [非全天]",
+      "group": "02 MBC 地方台",
+      "options": [],
+      "url": "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8"
+    },
+    {
+      "id": "HLATDTV.kr",
+      "name": "Yeosu MBC TV [非全天]",
+      "group": "02 MBC 地方台",
+      "options": [],
+      "url": "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8"
+    },
+    {
+      "id": "HLDRDTV.kr",
+      "name": "CJB TV [非全天]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8"
+    },
+    {
+      "id": "HLCGDTV.kr",
+      "name": "G1 TV [源 1]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
+    },
+    {
+      "id": "HLCGDTV.kr",
+      "name": "G1 TV [源 2]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8"
+    },
+    {
+      "id": "HLKJDTV.kr",
+      "name": "JIBS TV",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "https://media.jibs.co.kr/stream/1/play.m3u8"
+    },
+    {
+      "id": "HLDQDTV.kr",
+      "name": "JTV (전주방송) [非全天]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8"
+    },
+    {
+      "id": "HLDHDTV.kr",
+      "name": "KBC TV [非全天]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8"
+    },
+    {
+      "id": "HLDEDTV.kr",
+      "name": "TBC TV",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8"
+    },
+    {
+      "id": "HLDPDTV.kr",
+      "name": "UBC TV [非全天]",
+      "group": "03 SBS 地方台",
+      "options": [],
+      "url": "https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8"
+    },
+    {
+      "id": "ABN.kr",
+      "name": "ABN",
+      "group": "04 地方与公共台",
+      "options": [],
+      "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8"
+    },
+    {
+      "id": "KCTV.kr",
+      "name": "KCTV [非全天]",
+      "group": "04 地方与公共台",
+      "options": [],
+      "url": "http://119.77.96.184:1935/chn05/chn05/playlist.m3u8"
+    },
+    {
+      "id": "KTV.kr",
+      "name": "KTV",
+      "group": "04 地方与公共台",
+      "options": [],
+      "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
+    },
+    {
+      "id": "TBSTV.kr",
+      "name": "TBS TV",
+      "group": "04 地方与公共台",
+      "options": [],
+      "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8"
+    }
+  ],
+  "dynamic": {
+    "mbn": {
+      "upstream": "https://raw.githubusercontent.com/GoonhoLee/koreaiptv-auto-updater/main/korean_tv.m3u",
+      "minimumRemainingMinutes": 90,
+      "bitrates": [
+        1000,
+        600
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "korean-iptv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "seed": "node scripts/update.mjs --seed",
+    "test": "node --test",
+    "check": "node scripts/check.mjs"
+  }
+}
