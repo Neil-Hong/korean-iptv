@@ -1,0 +1,66 @@
+#EXTM3U
+# Auto-generated; HLS manifest checks do not prove playback or viewing rights.
+#EXTINF:-1 tvg-id="YonhapNews.kr" tvg-name="Yonhap News TV [PC VPN流畅]" group-title="01 综合与新闻",Yonhap News TV [PC VPN流畅]
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_216_AB271679.m3u8
+#EXTINF:-1 tvg-id="MBCTV.kr" tvg-name="MBC News [PC VPN流畅·TV卡顿]" group-title="01 综合与新闻",MBC News [PC VPN流畅·TV卡顿]
+http://koreatv.dothome.co.kr/mbc.php
+#EXTINF:-1 tvg-id="KBS1TV.kr" tvg-name="KBS 1TV [社区动态入口·授权未核实]" group-title="01 综合与新闻",KBS 1TV [社区动态入口·授权未核实]
+http://koreatv.dothome.co.kr/kbs1.php
+#EXTINF:-1 tvg-id="KBS2TV.kr" tvg-name="KBS 2TV [社区动态入口·授权未核实]" group-title="01 综合与新闻",KBS 2TV [社区动态入口·授权未核实]
+http://koreatv.dothome.co.kr/kbs2.php
+#EXTINF:-1 tvg-id="HLAODTV.kr" tvg-name="MBC Chungbuk [地方台·备用线路]" group-title="01 综合与新闻",MBC Chungbuk [地方台·备用线路]
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="JTBC.fast" tvg-name="JTBC FAST [实际节目待确认]" group-title="01 综合与新闻",JTBC FAST [实际节目待确认]
+https://noh-slb-samsung-fastcdn.uplus.co.kr/jtbc.stream/noll_index-v1-a1.m3u8
+#EXTINF:-1 tvg-id="SBSNews.kr" tvg-name="SBS No.1 News [FAST直连]" group-title="01 综合与新闻",SBS No.1 News [FAST直连]
+https://cc-0o3qqw2a7hb1t.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0o3qqw2a7hb1t/master.m3u8
+#EXTINF:-1 tvg-id="JTBCNews.kr" tvg-name="JTBC News [FAST直连]" group-title="01 综合与新闻",JTBC News [FAST直连]
+https://cc-k8vqdb7zen3j9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-k8vqdb7zen3j9/GCKB/JTBC/JTBCNews_KR/JTBCNews.m3u8
+#EXTINF:-1 tvg-id="TVChosun.kr" tvg-name="TV Chosun [源 1]" group-title="01 综合与新闻",TV Chosun [源 1]
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s3/chunklist.m3u8
+#EXTINF:-1 tvg-id="TVChosun.kr" tvg-name="TV Chosun [源 2]" group-title="01 综合与新闻",TV Chosun [源 2]
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVChosun2.kr" tvg-name="TV Chosun 2 [源 1]" group-title="01 综合与新闻",TV Chosun 2 [源 1]
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+https://onair2cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/chunklist.m3u8
+#EXTINF:-1 tvg-id="TVChosun2.kr" tvg-name="TV Chosun 2 [源 2]" group-title="01 综合与新闻",TV Chosun 2 [源 2]
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:-1 tvg-id="YTN.kr" tvg-name="YTN" group-title="01 综合与新闻",YTN
+https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_9171188557012390620_hls.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr" tvg-name="Chuncheon MBC TV [非全天]" group-title="02 MBC 地方台",Chuncheon MBC TV [非全天]
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr" tvg-name="Daejeon MBC TV [非全天]" group-title="02 MBC 地方台",Daejeon MBC TV [非全天]
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr" tvg-name="MBC Chungbuk TV" group-title="02 MBC 地方台",MBC Chungbuk TV
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr" tvg-name="Mokpo MBC TV [非全天]" group-title="02 MBC 地方台",Mokpo MBC TV [非全天]
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLATDTV.kr" tvg-name="Yeosu MBC TV [非全天]" group-title="02 MBC 地方台",Yeosu MBC TV [非全天]
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDRDTV.kr" tvg-name="CJB TV [非全天]" group-title="03 SBS 地方台",CJB TV [非全天]
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="G1 TV [源 1]" group-title="03 SBS 地方台",G1 TV [源 1]
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="G1 TV [源 2]" group-title="03 SBS 地方台",G1 TV [源 2]
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" tvg-name="JIBS TV" group-title="03 SBS 地方台",JIBS TV
+https://media.jibs.co.kr/stream/1/play.m3u8
+#EXTINF:-1 tvg-id="HLDQDTV.kr" tvg-name="JTV (전주방송) [非全天]" group-title="03 SBS 地方台",JTV (전주방송) [非全天]
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr" tvg-name="KBC TV [非全天]" group-title="03 SBS 地方台",KBC TV [非全天]
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDEDTV.kr" tvg-name="TBC TV" group-title="03 SBS 地方台",TBC TV
+http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr" tvg-name="UBC TV [非全天]" group-title="03 SBS 地方台",UBC TV [非全天]
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="ABN.kr" tvg-name="ABN" group-title="04 地方与公共台",ABN
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="KCTV.kr" tvg-name="KCTV [非全天]" group-title="04 地方与公共台",KCTV [非全天]
+http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr" tvg-name="KTV" group-title="04 地方与公共台",KTV
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr" tvg-name="TBS TV" group-title="04 地方与公共台",TBS TV
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
