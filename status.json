@@ -8,13 +8,13 @@
       "bitrate": 1000,
       "state": "available",
       "origin": "upstream",
-      "expiresAt": "2026-12-31T00:05:25.000Z"
+      "expiresAt": "2027-01-01T00:18:58.000Z"
     },
     {
       "bitrate": 600,
       "state": "available",
       "origin": "upstream",
-      "expiresAt": "2026-12-31T00:05:26.000Z"
+      "expiresAt": "2027-01-01T00:18:59.000Z"
     }
   ]
 }
