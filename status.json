@@ -2,17 +2,19 @@
   "fixedEntries": 30,
   "upstream": "ok",
   "dynamicPublishing": true,
-  "localDynamicEntries": 0,
+  "localDynamicEntries": 2,
   "mbn": [
     {
       "bitrate": 1000,
-      "state": "omitted",
-      "reason": "no verified candidate with enough validity remaining"
+      "state": "available",
+      "origin": "upstream",
+      "expiresAt": "2027-01-03T00:25:39.000Z"
     },
     {
       "bitrate": 600,
-      "state": "omitted",
-      "reason": "no verified candidate with enough validity remaining"
+      "state": "available",
+      "origin": "upstream",
+      "expiresAt": "2027-01-03T00:25:39.000Z"
     }
   ]
 }
